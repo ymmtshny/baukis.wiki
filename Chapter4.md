@@ -37,3 +37,11 @@ end
 ```
 
 
+データベースのセットアップ  
+database.ymlのpasswordを設定  
+`bin/rake db:create`  
+エラーでた => [gem 'mysql2', '~> 0.3.10' に変更](https://stackoverflow.com/questions/34226674/issue-with-rake-dbcreate)  
+`bin/rails s`で起動  
+
+## その他準備  
+
