@@ -24,3 +24,25 @@ class Robot
     end
 end
 ```
+
+### ブロック
+
+```
+[1,2,3,4,5].each{|n| puts n*2}
+```
+
+```
+class Robot  
+    def job
+        puts "start"
+        yield
+        puts "end"
+    end
+end
+
+robot = Robot.new
+robot.job {puts "Hello World!"}
+robot.job do 
+    puts "Hello World!"
+end
+```
