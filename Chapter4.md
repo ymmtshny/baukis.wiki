@@ -71,5 +71,5 @@ hostsファイルの設定
 ```
 127.0.01        example.com     baukis.example.com 
 ```
-http://example.com:4000/
+http://example.com:4000/  
 http://baukis.example.com:4000/
