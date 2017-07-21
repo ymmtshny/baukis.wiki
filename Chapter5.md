@@ -34,3 +34,30 @@ describe String do
         end
 end
 ```
+
+expectメソッドとマッチャー  
+`expect(T).to M`
+T: ターゲット
+M: マッチャー
+
+## テスト環境のGemパッケージ
+* rspec-rails
+* spring-commands-rspec
+* capybara
+* factory-girl
+
+
+Factory Girlの初期設定  
+spec_helper.rbを修正
+```
+RSpec.configure do |config|
+  config.fixture_path = "#{::Rails.root}/spec/fixtures"
+  config.use_transactional_fixtures = true
+  config.order = "random"
+  config.include FactoryGirl::Syntax::PPMethods
+  config.before(:suite) do
+    FactoryGirl.reload
+  end
+end
+```
+
