@@ -16,4 +16,6 @@ describe String do
 	end
 end
 ```
+実行
 `bin/rspec spec/experiments/string_spec.rb `
+`bin/rspec spec`
