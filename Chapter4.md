@@ -1,4 +1,4 @@
-# 開発プロジェクト指導
+# 開発プロジェクト始動
 ~/projects/baukis に移動、ゲストOSにログイン
 ```
 > vagrant ssh
@@ -44,4 +44,23 @@ database.ymlのpasswordを設定
 `bin/rails s`で起動  
 
 ## その他準備  
-
+タイムゾーンとロケールの設定
+ジェネレーターの設定
+config/application.rb
+```
+module Baukis
+  class Application < Rails::Application
+    config.time_zone = 'Tokyo'
+    config.i18n.load_path += 
+        Dir[Rails.root.join('config','locales','**','*.{rb.yml}').to_s]
+    config.i18n.default_locale = :ja    
+    config.generators do |g|
+      g.helper false
+      g.assets false
+      g.test_framework :rspec
+      g.controller_specs false
+      g.view_specs false
+    end
+  end
+end
+```
