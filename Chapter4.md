@@ -64,3 +64,12 @@ module Baukis
   end
 end
 ```
+
+hostsファイルの設定
+/private/etc/
+追加
+```
+127.0.01        example.com     baukis.example.com 
+```
+http://example.com:4000/
+http://baukis.example.com:4000/
