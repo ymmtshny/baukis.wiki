@@ -17,3 +17,17 @@ Rails.application.routes.draw do
 end
 
 ```
+
+### スタイルシートの分離
+
+app/assets/stylesheets/staff.css
+/*
+*= require_tree ./staff
+*/
+
+config/initializers/assets.rb
+```
+Rails.application.config.assets.precompile += %w( staff.css )
+```
+これでstaff.cssがアセットプリコンパイルの対象になる。
+
