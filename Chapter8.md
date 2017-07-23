@@ -35,3 +35,4 @@ class CreateStaffMembers < ActiveRecord::Migration
 end
 
 ```
+`bin/rake db:migrate`
