@@ -36,3 +36,8 @@ end
 
 ```
 `bin/rake db:migrate`
+
+カラムの確認
+```
+bin/rails r 'StaffMember.columns.each{|c| p [c.name, c.type]}'
+```
